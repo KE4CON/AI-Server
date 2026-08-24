@@ -19,13 +19,31 @@ the automated setup scripts) for a single mini-PC that runs two things on the lo
 - **Access:** everything is used over the local network — OpenTrack in a browser, the AI over its
   HTTP endpoint.
 
+## Get started
+
+On a fresh Ubuntu Server 26.04 mini-PC, copy this repository onto it and run one command:
+
+```bash
+chmod +x setup.sh
+sudo ./setup.sh
+```
+
+It asks a few short questions (press Enter to accept each default), then installs and starts the
+local AI (Ollama) and OpenTrack, and configures the firewall. See
+[`scripts/README.md`](scripts/README.md) for what it does, and the Installation Guide below for the
+full walk-through (including installing Ubuntu itself).
+
 ## What's in here
 
 Documentation is organized under `docs/` following the project house standard (a clear split
-between what a user follows and internal engineering notes). Planned books:
+between what a user follows and internal engineering notes). The three core guides are written:
 
-- **Installation Guide** — install Ubuntu, the AI server, and OpenTrack, step by step.
-- **Maintenance & Upgrade Guide** — keeping it patched, backed up, and healthy.
-- **Network Usage Guide** — reaching and using both services from other computers.
+- **[Installation Guide](docs/installation-guide/INSTALLATION_GUIDE.md)** — install Ubuntu, the AI
+  server, and OpenTrack, step by step.
+- **[Maintenance & Upgrade Guide](docs/maintenance-guide/MAINTENANCE_GUIDE.md)** — keeping it
+  patched, backed up, and healthy.
+- **[Network Usage Guide](docs/network-guide/NETWORK_GUIDE.md)** — reaching and using both services
+  from other computers.
 
-> Status: initial scaffold. Full documentation is being written.
+The `setup.sh` script is the one-command installer for the two services (it does **not** install
+Ubuntu itself — Part 1 of the Installation Guide covers that).
