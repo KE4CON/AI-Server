@@ -1,0 +1,17 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*~
+.vscode/
+.idea/
+
+# Python doc-pipeline artifacts
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated documents are published deliberately into docs/published/;
+# build scratch and temp output stay out.
+*.tmp
+*.log
